@@ -1,16 +1,27 @@
-## Hi there 👋
+## 👋 Hello World! I'm Winnata :D  
 
-<!--
-**winnata/winnata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I graduated with a **Bachelor’s Degree in Mobile Application Technology** from **BINUS University**.  
+💻 I have worked on **many projects during my study**, ranging from mobile apps, prototypes, to system integrations.  
+💼 I also completed a **1-year internship as a Mobile Application Developer**, focusing on building apps from scratch, improving UI/UX, and integrating APIs.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I Do
+- 📱 **Mobile Development** (Flutter, Java, Android Studio)  
+- 🌐 **Web Development** ( React.js)  
+- 🗄️ **Database Design** (Firebase)  
+- 🎨 **UI/UX Prototyping** (Figma, Canva)  
+
+---
+
+### 🌱 Currently Learning
+- Advanced **Flutter & Firebase** integration  
+- System design & performance optimization  
+
+---
+
+### 🤝 Let’s Connect
+- 📫 Reach me at: **winnata9999@gmail.com**  
+- 💼 LinkedIn: [https://www.linkedin.com/in/winnata/](https://www.linkedin.com/in/winnata/) 
+
+⚡ Fun fact: I love turning ideas into functional apps that people can actually use 🚀
